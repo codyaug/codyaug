@@ -1,6 +1,6 @@
-# Hi, I'm Cody A.
+# Full-stack AI engineer · NYC
 
-**Full-stack AI engineer in NYC.** I take AI agents from demo to production inside real businesses: connecting them to the systems people already use, keeping sensitive data where it belongs, and measuring whether they actually work.
+I take AI agents from demo to production inside real businesses: connecting them to the systems people already use, keeping sensitive data where it belongs, and measuring whether they actually work.
 
 By day I build and roll out AI systems for an engineering organization. On my own time I build agents for small businesses and regulated teams, and open tools for evaluating them.
 
