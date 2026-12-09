@@ -7,8 +7,8 @@ By day I build and roll out AI systems for an engineering organization. On my ow
 ## Selected work
 
 - **[mcp-scanner-bench](https://github.com/codyaug/mcp-scanner-bench)**: an open benchmark for MCP security scanners: 328 labeled cases across nine attack styles, a holdout split and a rug-pull track.
-- **agent-deploy-kit** *(coming soon)*: a reference deployment of a front-desk agent: messy systems, guardrails, staff approvals, tracing and evals.
-- **MinNec-Bench** *(coming soon)*: does an AI agent use only the data a task needs? A benchmark for regulated workflows.
+- **[agent-deploy-kit](https://github.com/codyaug/agent-deploy-kit)**: a reference deployment of a front-desk agent: messy systems, guardrails, staff approvals, tracing and evals.
+- **[MinNec-Bench](https://github.com/codyaug/minnec-bench)**: does an AI agent use only the data a task needs? A benchmark for regulated workflows.
 
 ## What I work on
 
